@@ -1,0 +1,3 @@
+STEP 9 -- equivalent(('or', 'p', 'q'), ('or', 'p', ('or', 'q', 'r')), [p, q]) -- the second expression also uses r
+-> KeyError: 'r' (r was never given a value, so the checker cannot answer)
+with the fix, over every variable of both (p, q, r): False | differing row: p=False,q=False,r=True
